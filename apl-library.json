@@ -1,20 +1,20 @@
 {
-  "name": "serpyco",
-  "package": "serpyco",
-  "version": "1.0.0",
-  "title": "مكتبة serpyco — مكتبة serpyco للغة APL للغة APL",
-  "description": "مكتبة serpyco للغة APL. كلمات عربية للغة APL تلف حزمة serpyco.",
-  "entry": "serpyco_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "serpyco"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "serpyco"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-serpyco"
+ "name": "serpyco",
+ "package": "serpyco",
+ "version": "1.0.0",
+ "title": "مكتبة serpyco للغة APL",
+ "description": "مكتبة serpyco للغة APL. كلمات عربية للغة APL تلف حزمة serpyco.",
+ "entry": "serpyco_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "serpyco"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "serpyco"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-serpyco"
 }
