@@ -3,7 +3,7 @@
  "package": "serpyco",
  "version": "1.0.0",
  "title": "مكتبة serpyco للغة APL",
- "description": "مكتبة serpyco للغة APL. كلمات عربية للغة APL تلف حزمة serpyco.",
+ "description": "تسلسل الأصناف بسرعة بأسماء عربية: المخططات والتحقق.",
  "entry": "serpyco_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
